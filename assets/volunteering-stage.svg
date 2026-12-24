@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#eaf2ff"/>
+  <circle cx="650" cy="85" r="140" fill="#d4e4ff"/>
+  <rect x="95" y="95" width="610" height="260" rx="18" fill="#fff" stroke="#a8c3ed" stroke-width="5"/>
+  <rect x="150" y="145" width="500" height="135" rx="10" fill="#15314f"/>
+  <circle cx="400" cy="212" r="52" fill="#2563eb"/>
+  <path d="M370 215l22 22 44-52" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="205" y="320" width="390" height="18" rx="9" fill="#2563eb"/>
+  <text x="400" y="385" text-anchor="middle" fill="#52657e" font-family="Arial" font-size="24" font-weight="700">BITS &amp; PRETZELS · VOLUNTEERING</text>
+</svg>

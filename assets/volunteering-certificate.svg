@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#f3f7fd"/>
+  <rect x="145" y="45" width="510" height="360" rx="12" fill="#fff" stroke="#2563eb" stroke-width="6"/>
+  <rect x="175" y="75" width="450" height="300" rx="6" fill="#fafdff" stroke="#d4e1f2" stroke-width="3"/>
+  <circle cx="400" cy="150" r="42" fill="#dbeafe" stroke="#2563eb" stroke-width="5"/>
+  <path d="M400 118l11 22 24 4-17 17 4 24-22-11-22 11 4-24-17-17 24-4z" fill="#2563eb"/>
+  <rect x="260" y="230" width="280" height="12" rx="6" fill="#9ab1ce"/>
+  <rect x="300" y="264" width="200" height="10" rx="5" fill="#c5d4e7"/>
+  <text x="400" y="330" text-anchor="middle" fill="#52657e" font-family="Arial" font-size="22" font-weight="700">VOLUNTEER CERTIFICATE</text>
+</svg>

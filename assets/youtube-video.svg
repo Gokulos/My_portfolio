@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#eaf2ff"/>
+  <rect x="70" y="55" width="660" height="340" rx="20" fill="#17243a"/>
+  <rect x="105" y="90" width="590" height="250" rx="12" fill="#263a56"/>
+  <circle cx="400" cy="215" r="58" fill="#2563eb"/>
+  <path d="M388 181v68l58-34z" fill="#fff"/>
+  <rect x="105" y="355" width="430" height="18" rx="9" fill="#8290a4"/>
+  <rect x="105" y="355" width="270" height="18" rx="9" fill="#2563eb"/>
+  <text x="400" y="405" text-anchor="middle" fill="#52657e" font-family="Arial" font-size="20" font-weight="700">GAMING &amp; GPU TESTING VIDEO</text>
+</svg>

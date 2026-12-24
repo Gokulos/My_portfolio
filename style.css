@@ -576,6 +576,90 @@ footer > a:last-child {
   color: var(--accent);
 }
 
+.coursework-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.coursework-card {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 0 4px 14px rgba(34, 64, 112, .025);
+  transition: border-color .2s, transform .2s, box-shadow .2s;
+}
+
+.coursework-card:hover {
+  transform: translateY(-4px);
+  border-color: #9db9e4;
+  box-shadow: var(--shadow);
+}
+
+.coursework-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+  color: var(--subtle);
+  font: 9px var(--mono);
+  letter-spacing: .11em;
+}
+
+.coursework-number {
+  color: var(--accent);
+}
+
+.coursework-category {
+  text-align: right;
+}
+
+.coursework-card h4 {
+  margin: 0;
+  font-size: 17px;
+  letter-spacing: -.035em;
+  line-height: 1.4;
+}
+
+.coursework-card > p {
+  margin: 9px 0 14px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.coursework-project-list {
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+.coursework-project-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  min-height: 48px;
+  border-bottom: 1px solid var(--line);
+  color: #344762;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.coursework-project-list a {
+  color: var(--accent-dark);
+  font: 9px var(--mono);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.coursework-project-list a:hover {
+  text-decoration: underline;
+}
+
 .timeline-mark {
   color: #a0adbf;
   font: 11px var(--mono);
@@ -942,12 +1026,12 @@ footer > a:last-child {
   border-top: 1px solid var(--line);
 }
 
-.interest-list > div {
+.interest-item {
   display: grid;
-  grid-template-columns: 45px 1fr 1fr;
-  align-items: center;
+  grid-template-columns: 45px 220px minmax(0, 1fr);
+  align-items: start;
   gap: 18px;
-  padding: 19px 0;
+  padding: 22px 0;
   border-bottom: 1px solid var(--line);
 }
 
@@ -956,13 +1040,84 @@ footer > a:last-child {
   font: 10px var(--mono);
 }
 
-.interest-list b {
+.interest-copy {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.interest-copy b {
   font-size: 13px;
 }
 
-.interest-list small {
+.interest-copy small {
+  margin-top: 7px;
   color: var(--muted);
   font-size: 10px;
+}
+
+.interest-copy .project-link {
+  display: block;
+  width: fit-content;
+  margin-top: 8px;
+}
+
+.interest-gallery {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(180px, 48%);
+  gap: 10px;
+  min-width: 0;
+  overflow-x: auto;
+  padding: 0 2px 10px;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-inline: contain;
+  scrollbar-color: #a9c5f3 transparent;
+  scrollbar-width: thin;
+}
+
+.interest-gallery:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, .25);
+  outline-offset: 5px;
+  border-radius: 8px;
+}
+
+.interest-gallery::-webkit-scrollbar {
+  height: 6px;
+}
+
+.interest-gallery::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: #b8cdee;
+}
+
+.interest-gallery figure {
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #edf4ff;
+  scroll-snap-align: start;
+}
+
+.interest-gallery figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.interest-gallery figcaption {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 4px 7px;
+  border-radius: 5px;
+  background: rgba(21, 36, 59, .82);
+  color: #fff;
+  font: 8px var(--mono);
+  letter-spacing: .04em;
 }
 
 .contact-section {
@@ -1048,6 +1203,7 @@ footer > a:last-child {
   .orbit-two { width: 420px; height: 420px; }
   .section { grid-template-columns: 150px 1fr; gap: 4%; }
   .project-grid { grid-template-columns: 1fr 1fr; }
+  .coursework-grid { grid-template-columns: 1fr; }
   .seminars-section .project-card:last-child { grid-column: span 2; }
   .skill-grid { grid-template-columns: repeat(2, 1fr); }
 }
@@ -1101,8 +1257,12 @@ footer > a:last-child {
     padding: 18px;
   }
   .projects-section .project-art { min-height: 0; }
-  .interest-list > div { grid-template-columns: 30px 1fr; gap: 10px; }
-  .interest-list small { grid-column: 2; }
+  .interest-item { grid-template-columns: 30px 1fr; gap: 10px; }
+  .interest-copy { grid-column: 2; }
+  .interest-gallery {
+    grid-column: 1 / -1;
+    grid-auto-columns: minmax(220px, 82%);
+  }
   .contact-section { padding: 65px 0 45px; }
   .contact-inner { margin-top: 40px; }
   .contact-details { flex-direction: column; margin-top: 48px; }
